@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prayer Requests - St. Johns Chapel Mengo Senior School</title>
+    <meta name="description" content="Submit your prayer requests to St. Johns Chapel Mengo. We're here to pray with you and for you.">
+    <meta name="keywords" content="prayer, prayer requests, intercession, St. Johns Chapel Mengo, church prayer">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛪</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Christmas Message Banner -->
+    <div class="christmas-banner">
+        <div class="banner-content">
+            🎄✨ WISHING YOU ALL A VERY MERRY CHRISTMAS AND A PROSPEROUS NEW YEAR! 🎅🎁 May God's blessings fill your life with joy, peace, and prosperity! ✨🎄
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>St. Johns Chapel Mengo</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="prayer.html">Prayer</a></li>
+                <li><a href="giving.html">Give Online</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Prayer Requests</h2>
+            <p>"The prayer of a righteous person is powerful and effective" - James 5:16</p>
+        </div>
+    </section>
+
+    <!-- Rotating Bible Verses Section -->
+    <section class="bible-verses-section">
+        <div class="container">
+            <div class="bible-verse-container">
+                <div class="bible-verse-icon">📖</div>
+                <div class="bible-verse-content">
+                    <blockquote id="bibleVerse" class="bible-verse">
+                        "The prayer of a righteous person is powerful and effective." - James 5:16
+                    </blockquote>
+                    <cite id="bibleReference" class="bible-reference">James 5:16</cite>
+                </div>
+                <div class="verse-navigation">
+                    <button id="prevVerse" class="verse-btn">‹</button>
+                    <span id="verseCounter" class="verse-counter">1 / 10</span>
+                    <button id="nextVerse" class="verse-btn">›</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="prayer-content">
+        <div class="container">
+            <h2>🙏 We Pray With You</h2>
+            <p class="section-intro">At St. Johns Chapel Mengo, we believe in the power of prayer and the importance of community support. Whether you're facing challenges, celebrating victories, or simply need encouragement, our church family is here to stand with you in prayer.</p>
+
+            <div class="prayer-sections">
+                <!-- Submit Prayer Request -->
+                <div class="prayer-request-section">
+                    <h3>📝 Submit Your Prayer Request</h3>
+                    <p>Share your prayer needs with us. Our pastoral team and church family will pray for you and follow up as appropriate.</p>
+                    
+                    <div class="prayer-form-container">
+                        <form class="prayer-form" id="prayerForm">
+                            <div class="form-group">
+                                <label for="prayerName">Your Name *</label>
+                                <input type="text" id="prayerName" name="prayerName" required placeholder="Your full name">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="prayerEmail">Email Address *</label>
+                                <input type="email" id="prayerEmail" name="prayerEmail" required placeholder="your.email@example.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="prayerPhone">Phone Number (Optional)</label>
+                                <input type="tel" id="prayerPhone" name="prayerPhone" placeholder="+256 XXX XXX XXX">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="prayerType">Type of Prayer Request</label>
+                                <select id="prayerType" name="prayerType">
+                                    <option value="">Select a category</option>
+                                    <option value="healing">Healing & Health</option>
+                                    <option value="family">Family & Relationships</option>
+                                    <option value="work">Work & Career</option>
+                                    <option value="school">School & Education</option>
+                                    <option value="financial">Financial Needs</option>
+                                    <option value="guidance">Guidance & Direction</option>
+                                    <option value="thanksgiving">Thanksgiving & Praise</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="prayerRequest">Your Prayer Request *</label>
+                                <textarea id="prayerRequest" name="prayerRequest" rows="6" required placeholder="Share your prayer request with us. We commit to praying for you..."></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="followUp">Follow-up Preference</label>
+                                <select id="followUp" name="followUp">
+                                    <option value="prayer-only">Pray for me (no follow-up needed)</option>
+                                    <option value="email">Email me updates and encouragement</option>
+                                    <option value="call">Call me to pray with me personally</option>
+                                    <option value="visit">Visit me in person (if local)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="prayerPrivacy" name="prayerPrivacy" required>
+                                    I understand that this prayer request will be shared with the pastoral team for prayer purposes
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn prayer-submit-btn">🙏 Submit Prayer Request</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Prayer Guidelines -->
+                <div class="prayer-guidelines">
+                    <h3>📋 Prayer Request Guidelines</h3>
+                    <div class="guidelines-grid">
+                        <div class="guideline-item">
+                            <h4>🤝 Confidentiality</h4>
+                            <p>Your prayer requests are handled with the utmost confidentiality. Only our pastoral team will have access to specific details unless you give explicit permission to share broadly.</p>
+                        </div>
+                        <div class="guideline-item">
+                            <h4>⏰ Response Time</h4>
+                            <p>We typically respond to prayer requests within 24-48 hours. Urgent requests are prioritized and may receive same-day response.</p>
+                        </div>
+                        <div class="guideline-item">
+                            <h4>💝 Follow-up</h4>
+                            <p>We believe in walking with you through your journey. Based on your preference, we'll follow up to provide encouragement and support.</p>
+                        </div>
+                        <div class="guideline-item">
+                            <h4>🙏 Prayer Team</h4>
+                            <p>Our dedicated prayer team meets regularly to pray specifically for all requests received. Your needs are lifted up consistently.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prayer Warriors -->
+                <div class="prayer-warriors">
+                    <h3>⚔️ Join Our Prayer Team</h3>
+                    <p class="section-intro">Be part of a dedicated group of intercessors who commit to pray regularly for our church, community, and world. No experience required—just a heart for prayer.</p>
+                    
+                    <div class="prayer-team-benefits">
+                        <h4>Why Join Our Prayer Team?</h4>
+                        <ul>
+                            <li>Weekly prayer updates and specific requests</li>
+                            <li>Monthly prayer team meetings and training</li>
+                            <li>Opportunity to intercede for church services and events</li>
+                            <li>Special access to prayer requests and pastoral updates</li>
+                            <li>Community of faithful intercessors supporting each other</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="tel:+256788806009" class="btn">📞 Sign Up to Pray</a>
+                </div>
+
+                <!-- Prayer Resources -->
+                <div class="prayer-resources">
+                    <h3>📚 Prayer Resources</h3>
+                    <p class="section-intro">Grow in your prayer life with these helpful resources and tools.</p>
+                    
+                    <div class="resources-grid">
+                        <div class="resource-item">
+                            <h4>Daily Prayer Guide</h4>
+                            <p>A simple guide to help you pray for our church, your family, and your community each day.</p>
+                            <a href="contact.html" class="btn-small">Get Guide</a>
+                        </div>
+                        <div class="resource-item">
+                            <h4>Prayer Ministry Contact</h4>
+                            <p>Need immediate prayer support? Our prayer ministry is available 24/7 for urgent requests.</p>
+                            <a href="tel:+256788806009" class="btn-small">Call Now</a>
+                        </div>
+                        <div class="resource-item">
+                            <h4>Online Prayer Rooms</h4>
+                            <p>Join our virtual prayer rooms during special services and throughout the week.</p>
+                            <a href="https://www.youtube.com/@st.johnschapelmengo" class="btn-small">Join Live</a>
+                        </div>
+                        <div class="resource-item">
+                            <h4>Prayer Journal</h4>
+                            <p>Download our prayer journal template to track your prayers and God's answers over time.</p>
+                            <a href="contact.html" class="btn-small">Download</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prayer Wall (if applicable) -->
+                <div class="prayer-wall">
+                    <h3>💬 Community Prayer Wall</h3>
+                    <p class="section-intro">While respecting privacy, we share some general prayer categories that our community is lifting up. You can pray with us and add your own prayers.</p>
+                    
+                    <div class="prayer-categories">
+                        <div class="prayer-category">
+                            <h4>🙏 Healing & Health</h4>
+                            <p>Praying for several members dealing with health challenges, including recovery from surgery and ongoing medical treatments.</p>
+                        </div>
+                        <div class="prayer-category">
+                            <h4>💼 Jobs & Provision</h4>
+                            <p>Interceding for job opportunities, financial provision, and breakthrough for families facing economic challenges.</p>
+                        </div>
+                        <div class="prayer-category">
+                            <h4>🎓 Students & Education</h4>
+                            <p>Praying for exam success, university admissions, and young people making important life decisions.</p>
+                        </div>
+                        <div class="prayer-category">
+                            <h4>❤️ Relationships & Families</h4>
+                            <p>Seeking God's healing and restoration for marriages, family relationships, and new connections.</p>
+                        </div>
+                        <div class="prayer-category">
+                            <h4>🌍 Church & Community</h4>
+                            <p>Praying for our church's growth, upcoming events, and impact in the Mengo community.</p>
+                        </div>
+                        <div class="prayer-category">
+                            <h4>🎉 Celebrations & Thanksgiving</h4>
+                            <p>Thanking God for recent graduations, new jobs, answered prayers, and His faithfulness.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="prayer-cta">
+                <h3>🙏 "The effective, fervent prayer of a righteous man avails much"</h3>
+                <p>James 5:16 - Your prayers matter. Whether you're in a season of joy or struggle, celebration or challenge, know that our church family is standing with you in prayer.</p>
+                <a href="contact.html" class="btn">Get Connected</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Phone: +256 788 806 009</p>
+                <p>Email: <a href="mailto:stjohnschapelmengo@gmail.com">stjohnschapelmengo@gmail.com</a></p>
+                <p>Location: Mengo, Uganda</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="prayer.html">Prayer</a></li>
+                    <li><a href="giving.html">Give Online</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Service Times</h4>
+                <p>Sunday Worship: 9:00 AM</p>
+                <p>Tuesday Bible Study: 4:30-6pm</p>
+                <p>Worship Evening: Last Friday of month</p>
+                <p><strong>🔴 Live on YouTube every Sunday</strong></p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <a href="https://www.instagram.com/stjohnschapel_mengo?igsh=bXRwZGNxbzIzdGk1" target="_blank">Instagram</a><br>
+                <a href="https://www.tiktok.com/@st..johns.chapel?_r=1&_t=ZM-91I4IBGMUga" target="_blank">TikTok</a><br>
+                <a href="https://www.youtube.com/@st.johnschapelmengo" target="_blank">YouTube</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 St. Johns Chapel Mengo. All rights reserved. | <a href="https://www.youtube.com/@st.johnschapelmengo" target="_blank" style="color: #60a5fa;">Watch Live on YouTube</a></p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 14L12 9L17 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        // Rotating Bible Verses
+        const bibleVerses = [
+            {
+                verse: "The prayer of a righteous person is powerful and effective.",
+                reference: "James 5:16"
+            },
+            {
+                verse: "Pray without ceasing.",
+                reference: "1 Thessalonians 5:17"
+            },
+            {
+                verse: "Ask and it will be given to you; seek and you will find; knock and the door will be opened to you.",
+                reference: "Matthew 7:7"
+            },
+            {
+                verse: "If you remain in me and my words remain in you, ask whatever you wish, and it will be done for you.",
+                reference: "John 15:7"
+            },
+            {
+                verse: "This is the confidence we have in approaching God: that if we ask anything according to his will he hears us.",
+                reference: "1 John 5:14"
+            },
+            {
+                verse: "Be joyful in hope, patient in affliction, faithful in prayer.",
+                reference: "Romans 12:12"
+            },
+            {
+                verse: "And when you pray, do not keep on babbling like pagans, for they think they will be heard because of their many words.",
+                reference: "Matthew 6:7"
+            },
+            {
+                verse: "Let us then approach God's throne of grace with confidence, so that we may receive mercy and find grace to help us in our time of need.",
+                reference: "Hebrews 4:16"
+            },
+            {
+                verse: "Devote yourselves to prayer, being watchful and thankful.",
+                reference: "Colossians 4:2"
+            },
+            {
+                verse: "Therefore I tell you, whatever you ask for in prayer, believe that you have received it, and it will be yours.",
+                reference: "Mark 11:24"
+            }
+        ];
+
+        let currentVerseIndex = 0;
+        let verseInterval;
+
+        function updateVerse() {
+            const verseElement = document.getElementById('bibleVerse');
+            const referenceElement = document.getElementById('bibleReference');
+            const counterElement = document.getElementById('verseCounter');
+
+            if (verseElement && referenceElement && counterElement) {
+                // Add fade out effect
+                verseElement.style.opacity = '0';
+                referenceElement.style.opacity = '0';
+
+                setTimeout(() => {
+                    verseElement.textContent = `"${bibleVerses[currentVerseIndex].verse}"`;
+                    referenceElement.textContent = bibleVerses[currentVerseIndex].reference;
+                    counterElement.textContent = `${currentVerseIndex + 1} / ${bibleVerses.length}`;
+
+                    // Add fade in effect
+                    verseElement.style.opacity = '1';
+                    referenceElement.style.opacity = '1';
+                }, 300);
+            }
+        }
+
+        function nextVerse() {
+            currentVerseIndex = (currentVerseIndex + 1) % bibleVerses.length;
+            updateVerse();
+            resetAutoRotate();
+        }
+
+        function prevVerse() {
+            currentVerseIndex = (currentVerseIndex - 1 + bibleVerses.length) % bibleVerses.length;
+            updateVerse();
+            resetAutoRotate();
+        }
+
+        function resetAutoRotate() {
+            clearInterval(verseInterval);
+            verseInterval = setInterval(() => {
+                nextVerse();
+            }, 180000); // 3 minutes = 180000 milliseconds
+        }
+
+        // Initialize verse rotation
+        document.addEventListener('DOMContentLoaded', () => {
+            updateVerse();
+            resetAutoRotate();
+
+            // Add event listeners for navigation buttons
+            const prevBtn = document.getElementById('prevVerse');
+            const nextBtn = document.getElementById('nextVerse');
+
+            if (prevBtn) {
+                prevBtn.addEventListener('click', prevVerse);
+            }
+
+            if (nextBtn) {
+                nextBtn.addEventListener('click', nextVerse);
+            }
+        });
+
+        // Prayer form submission
+        document.getElementById('prayerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Simple validation
+            const name = this.prayerName.value;
+            const email = this.prayerEmail.value;
+            const request = this.prayerRequest.value;
+            const privacy = this.prayerPrivacy.checked;
+
+            if (name && email && request && privacy) {
+                // Show success message
+                const submitBtn = this.querySelector('.prayer-submit-btn');
+                const originalText = submitBtn.textContent;
+                submitBtn.textContent = '🙏 Prayer Request Sent!';
+                submitBtn.style.background = '#10b981';
+
+                setTimeout(() => {
+                    submitBtn.textContent = originalText;
+                    submitBtn.style.background = '';
+                    this.reset();
+                }, 3000);
+
+                // Here you would typically send the data to a server
+                console.log('Prayer request submitted:', {
+                    name: name,
+                    email: email,
+                    request: request,
+                    type: this.prayerType.value,
+                    followUp: this.followUp.value
+                });
+            } else {
+                alert('Please fill in all required fields and confirm the privacy agreement.');
+            }
+        });
+    </script>
+</body>
+</html>

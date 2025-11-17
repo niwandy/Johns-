@@ -1,0 +1,557 @@
+a<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Johns Chapel Mengo Senior School</title>
+    <meta name="description" content="A vibrant young church in Mengo with an average age of 18, dedicated to worship, fellowship, and spiritual growth.">
+    <meta name="keywords" content="church, Mengo, youth, worship, fellowship, St. Johns Chapel">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛪</text></svg>">
+    
+    <!-- YouTube API -->
+    <script src="https://apis.google.com/js/platform.js"></script>
+    <script async src="https://www.youtube.com/iframe_api"></script>
+</head>
+<body>
+    <!-- Christmas Message Banner -->
+    <div class="christmas-banner">
+        <div class="banner-content">
+            🎄✨ WISHING YOU ALL A VERY MERRY CHRISTMAS AND A PROSPEROUS NEW YEAR! 🎅🎁 May God's blessings fill your life with joy, peace, and prosperity! ✨🎄
+        </div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div class="loading">
+        <div class="spinner"></div>
+    </div>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>St. Johns Chapel Mengo</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="prayer.html">Prayer</a></li>
+                <li><a href="giving.html">Give Online</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="church-logo">
+                <img src="logo.jpg" alt="St. Johns Chapel Mengo Logo" class="logo-svg">
+            </div>
+            <h2>Welcome to St. Johns Chapel Mengo</h2>
+            <p>A vibrant young church passionately dedicated to worship, fellowship, and spiritual growth in the heart of Mengo.</p>
+            <a href="services.html" class="btn">Join Our Community</a>
+        </div>
+    </section>
+
+    <section id="mission">
+        <div class="container">
+            <h2>Our Mission & Vision</h2>
+            <p class="section-intro">At St. Johns Chapel Mengo, we're more than just a church – we're a movement of young believers transforming lives through faith, community, and service.</p>
+            <div class="mission-content">
+                <div class="mission-card">
+                    <div class="card-icon">🎵</div>
+                    <h3>Worship</h3>
+                    <p>Experience powerful worship services that connect hearts to heaven through contemporary music, traditional hymns, and heartfelt praise that resonates with today's generation.</p>
+                    <div class="card-stats">3 Services Weekly</div>
+                </div>
+                <div class="mission-card">
+                    <div class="card-icon">🤝</div>
+                    <h3>Fellowship</h3>
+                    <p>Build meaningful relationships in a welcoming community where young people can grow spiritually and socially together in authentic, life-changing ways.</p>
+                    <div class="card-stats">18+ Avg Age</div>
+                </div>
+                <div class="mission-card">
+                    <div class="card-icon">📖</div>
+                    <h3>Discipleship</h3>
+                    <p>Deepen your faith through Bible study, prayer, and mentorship programs designed specifically for young adults seeking spiritual growth.</p>
+                    <div class="card-stats">Weekly Bible Study</div>
+                </div>
+                <div class="mission-card">
+                    <div class="card-icon">🌍</div>
+                    <h3>Outreach</h3>
+                    <p>Impact our local Mengo community and beyond through service projects, evangelism, and social initiatives that make a real difference.</p>
+                    <div class="card-stats">Community Focused</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Christmas Production Section -->
+    <section id="christmas-production" class="christmas-production">
+        <div class="container">
+            <h2>🎄 Christmas Production 2025 🎄</h2>
+            <p class="section-intro">A Spectacular Night of Worship, Drama, and Celebration! Don't miss our biggest event of the year featuring our talented youth.</p>
+            
+            <div class="event-basics">
+                <div class="basic-info">
+                    <h3>📅 November 27th, 2025</h3>
+                    <p>⏰ 6:00 PM - 9:00 PM | 📍 St. Johns Chapel Mengo</p>
+                </div>
+            </div>
+
+            <div class="christmas-featured-image">
+                <img src="christmas-image.jpg" alt="Christmas Production Featured Image">
+            </div>
+
+            <div class="visual-countdown">
+                <h3>⏰ Countdown to Christmas Production!</h3>
+                <div class="countdown-container">
+                    <div class="countdown-unit">
+                        <div class="countdown-circle">
+                            <span class="countdown-number" id="days">--</span>
+                        </div>
+                        <span class="countdown-label">Days</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-unit">
+                        <div class="countdown-circle">
+                            <span class="countdown-number" id="hours">--</span>
+                        </div>
+                        <span class="countdown-label">Hours</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-unit">
+                        <div class="countdown-circle">
+                            <span class="countdown-number" id="minutes">--</span>
+                        </div>
+                        <span class="countdown-label">Minutes</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-unit">
+                        <div class="countdown-circle">
+                            <span class="countdown-number" id="seconds">--</span>
+                        </div>
+                        <span class="countdown-label">Seconds</span>
+                    </div>
+                </div>
+                <div class="countdown-message">
+                    <p>🎭 Live Drama | 🎵 Christmas Worship | 🎪 Variety Performances | 🎁 Community Fellowship</p>
+                </div>
+            </div>
+
+            <div class="event-features">
+                <h3>✨ What to Expect</h3>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎭</div>
+                        <h4>Live Drama & Theater</h4>
+                        <p>Watch our talented young people bring the Christmas story to life through powerful performances.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎵</div>
+                        <h4>Christmas Worship</h4>
+                        <p>Beautiful Christmas carols and contemporary worship songs performed by our youth team.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎪</div>
+                        <h4>Variety Performances</h4>
+                        <p>Enjoy dance, poetry, comedy sketches, and special presentations celebrating Christmas joy.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎁</div>
+                        <h4>Community Fellowship</h4>
+                        <p>Connect with our church family and the wider Mengo community in Christmas spirit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-cta">
+                <h3>🎫 Reserve Your FREE Tickets!</h3>
+                <p>Admission is completely FREE, but we recommend reserving your spot to guarantee seating for you and your family.</p>
+                <div class="event-buttons">
+                    <a href="tel:+256788806009" class="event-btn primary">📞 Call to Reserve</a>
+                    <a href="https://wa.me/256788806009" class="event-btn">💬 WhatsApp Us</a>
+                    <a href="mailto:stjohnschapelmengo@gmail.com" class="event-btn">✉️ Email RSVP</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="youth-focus">
+        <div class="container">
+            <h2>Young Church, Big Dreams</h2>
+            <p class="section-intro">We're not just another church – we're a fresh expression of faith designed specifically for young adults who want to make a difference in their community and the world.</p>
+            <div class="youth-content">
+                <div class="youth-gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">🎵</div>
+                        <div class="gallery-overlay">
+                            <h4>Worship Services</h4>
+                            <p>Experience God in contemporary worship</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">🤝</div>
+                        <div class="gallery-overlay">
+                            <h4>Fellowship</h4>
+                            <p>Build meaningful relationships</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">📖</div>
+                        <div class="gallery-overlay">
+                            <h4>Bible Study</h4>
+                            <p>Grow in faith through God's Word</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">🌍</div>
+                        <div class="gallery-overlay">
+                            <h4>Community Service</h4>
+                            <p>Make a difference in Mengo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="upcoming">
+        <div class="container">
+            <h2>What's Happening</h2>
+            <div class="events-grid">
+                <div class="event-card">
+                    <h3>Sunday Worship</h3>
+                    <p class="event-time">Every Sunday</p>
+                    <p>Join us for inspiring worship, relevant teaching, and community connection.</p>
+                </div>
+                <div class="event-card">
+                    <h3>Bible Study</h3>
+                    <p class="event-time">Tuesdays 4:30-6:00 PM</p>
+                    <p>Deep dive into God's Word with fellow young believers.</p>
+                </div>
+                <div class="event-card">
+                    <h3>Worship Evening</h3>
+                    <p class="event-time">Last Friday of Month</p>
+                    <p>A special night of extended worship and fellowship.</p>
+                </div>
+                <div class="event-card">
+                    <h3>Christmas Production</h3>
+                    <p class="event-time">November 27th, 6:00 PM</p>
+                    <p>🎄 Spectacular night of worship, drama, and celebration featuring our youth!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <h2>What Our Community Says</h2>
+            <p class="section-intro">Don't just take our word for it – hear from the young people who call St. Johns Chapel Mengo their spiritual home.</p>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <div class="testimonial-avatar">👩</div>
+                    <p>"St. Johns Chapel has been my spiritual home. The youth-focused approach and welcoming community helped me grow tremendously in my faith. I found friends who genuinely care about each other and a place where I can be myself."</p>
+                    <cite>- Sarah, 19</cite>
+                    <div class="testimonial-rating">★★★★★</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-avatar">👨</div>
+                    <p>"The worship services are amazing! Contemporary music that speaks to my generation, combined with solid biblical teaching that actually applies to real life. The Bible study sessions have completely changed how I read and understand God's Word."</p>
+                    <cite>- Michael, 22</cite>
+                    <div class="testimonial-rating">★★★★★</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-avatar">👩</div>
+                    <p>"Found amazing friends here. The fellowship and community outreach programs have changed my perspective on serving others. Being part of this young church has given me purpose and direction in my life."</p>
+                    <cite>- Grace, 18</cite>
+                    <div class="testimonial-rating">★★★★★</div>
+                </div>
+            </div>
+            <div class="testimonial-cta">
+                <h3>Ready to Join Our Story?</h3>
+                <p>Your journey with God and this amazing community could start today. We'd love to welcome you home.</p>
+                <a href="contact.html" class="btn">Connect With Us</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Get in touch with us:</p>
+            <p>Phone: +256 788 806 009</p>
+            <p>Follow us on <a href="https://www.instagram.com/stjohnschapel_mengo?igsh=bXRwZGNxbzIzdGk1" target="_blank">Instagram</a> and <a href="https://www.tiktok.com/@st..johns.chapel?_r=1&_t=ZM-91I4IBGMUga" target="_blank">TikTok</a></p>
+        </div>
+    </section>
+
+    <!-- YouTube Media Section -->
+    <section id="youtube-media">
+        <div class="container">
+            <h2>Watch & Connect</h2>
+            <p class="section-intro">Experience our worship, sermons, and community through our YouTube channel. Join us live or catch up on messages anytime.</p>
+            
+            <!-- Featured Video -->
+            <div class="featured-video">
+                <h3>🎥 Latest Message</h3>
+                <div class="video-container">
+                    <iframe
+                        id="mainVideo"
+                        width="100%"
+                        height="400"
+                        src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                        title="Latest Sermon"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- YouTube Navigation -->
+            <div class="youtube-nav">
+                <div class="youtube-tabs">
+                    <button class="tab-btn active" data-tab="live">📺 Live Stream</button>
+                    <button class="tab-btn" data-tab="recent">🆕 Recent Videos</button>
+                    <button class="tab-btn" data-tab="playlists">📋 Playlists</button>
+                    <button class="tab-btn" data-tab="search">🔍 Search</button>
+                </div>
+            </div>
+
+            <!-- Live Stream Tab -->
+            <div class="youtube-content active" id="live">
+                <div class="live-stream-container">
+                    <h3>📺 Live Service</h3>
+                    <div class="video-container">
+                        <iframe
+                            width="100%"
+                            height="400"
+                            src="https://www.youtube.com/embed/live_stream?channel=UCudjnJA73atjNDKYn_b79Mg"
+                            title="Live Stream - St. Johns Chapel Mengo"
+                            frameborder="0"
+                            allowfullscreen
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allow-web-share="true">
+                        </iframe>
+                    </div>
+                    <div class="live-info">
+                        <p><strong>Next Service:</strong> Every Sunday at 10:00 AM | <strong>Location:</strong> Mengo, Uganda</p>
+                        <p>🔴 <span class="live-status" id="liveStatus">Checking Live Status...</span></p>
+                        <div class="live-schedule">
+                            <h4>🕐 Service Times</h4>
+                            <ul>
+                                <li><strong>Sunday Worship:</strong> 9:00 AM - 11:00 AM</li>
+                                <li><strong>Tuesday Bible Study:</strong> 4:30 PM - 6:00 PM</li>
+                                <li><strong>Worship Evening:</strong> Last Friday of Month, 6:00 PM - 8:00 PM</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Videos Tab -->
+            <div class="youtube-content" id="recent">
+                <h3>🆕 Recent Messages</h3>
+                <div class="video-grid">
+                    <div class="video-item" data-video-id="dQw4w9WgXcQ">
+                        <div class="video-thumbnail">
+                            <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg" alt="Recent Sermon">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶</div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Sunday Worship - Latest Message</h4>
+                            <p>Join us for inspiring worship and powerful teaching...</p>
+                            <span class="video-duration">45:30</span>
+                        </div>
+                    </div>
+                    <div class="video-item" data-video-id="dQw4w9WgXcQ">
+                        <div class="video-thumbnail">
+                            <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg" alt="Bible Study">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶</div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Bible Study - Growing in Faith</h4>
+                            <p>Deep dive into God's word with our youth group...</p>
+                            <span class="video-duration">32:15</span>
+                        </div>
+                    </div>
+                    <div class="video-item" data-video-id="dQw4w9WgXcQ">
+                        <div class="video-thumbnail">
+                            <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg" alt="Worship Night">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶</div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Worship Night - Extended Praise</h4>
+                            <p>Experience God through contemporary worship music...</p>
+                            <span class="video-duration">1:12:45</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Playlists Tab -->
+            <div class="youtube-content" id="playlists">
+                <h3>📋 Our YouTube Playlists</h3>
+                <div class="playlist-grid">
+                    <div class="playlist-item">
+                        <div class="playlist-icon">🎵</div>
+                        <h4>Worship Services</h4>
+                        <p>Complete worship services and sermons</p>
+                        <span class="playlist-count">25 videos</span>
+                        <button class="btn-small" onclick="loadPlaylist('PLFGfX-NnL9yj2gVUFhQCqKw9v0v0E4n6')">View Playlist</button>
+                    </div>
+                    <div class="playlist-item">
+                        <div class="playlist-icon">📖</div>
+                        <h4>Bible Study Series</h4>
+                        <p>Weekly Bible study sessions</p>
+                        <span class="playlist-count">18 videos</span>
+                        <button class="btn-small" onclick="loadPlaylist('PLFGfX-NnL9yj2gVUFhQCqKw9v0v0E4n6')">View Playlist</button>
+                    </div>
+                    <div class="playlist-item">
+                        <div class="playlist-icon">🎤</div>
+                        <h4>Youth Ministry</h4>
+                        <p>Youth-focused content and events</p>
+                        <span class="playlist-count">12 videos</span>
+                        <button class="btn-small" onclick="loadPlaylist('PLFGfX-NnL9yj2gVUFhQCqKw9v0v0E4n6')">View Playlist</button>
+                    </div>
+                    <div class="playlist-item">
+                        <div class="playlist-icon">🌟</div>
+                        <h4>Special Events</h4>
+                        <p>Conferences, retreats, and special gatherings</p>
+                        <span class="playlist-count">8 videos</span>
+                        <button class="btn-small" onclick="loadPlaylist('PLFGfX-NnL9yj2gVUFhQCqKw9v0v0E4n6')">View Playlist</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Search Tab -->
+            <div class="youtube-content" id="search">
+                <h3>🔍 Search Our Videos</h3>
+                <div class="search-container">
+                    <div class="search-box">
+                        <input type="text" id="youtubeSearch" placeholder="Search for sermons, worship, or topics...">
+                        <button class="search-btn" onclick="searchYouTube()">🔍</button>
+                    </div>
+                    <div class="search-filters">
+                        <select id="videoType">
+                            <option value="all">All Videos</option>
+                            <option value="sermons">Sermons</option>
+                            <option value="worship">Worship</option>
+                            <option value="testimony">Testimonies</option>
+                            <option value="youth">Youth Ministry</option>
+                        </select>
+                        <select id="videoLength">
+                            <option value="all">Any Length</option>
+                            <option value="short">Short (< 10 min)</option>
+                            <option value="medium">Medium (10-30 min)</option>
+                            <option value="long">Long (> 30 min)</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="searchResults" class="search-results">
+                    <p>Enter a search term to find relevant videos from our channel.</p>
+                </div>
+            </div>
+
+            <!-- YouTube Channel Info -->
+            <div class="youtube-channel">
+                <div class="channel-info">
+                    <div class="channel-avatar">
+                        <img src="https://yt3.ggpht.com/ytc/AL5GRJVUdl8wQ1Y6sF1w5V2B2C2X4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U=s176-c-k-c0x00ffffff-no-rj" alt="St. Johns Chapel Mengo Church" id="channelAvatar">
+                    </div>
+                    <div class="channel-details">
+                        <h3 id="channelName">St. Johns Chapel Mengo</h3>
+                        <p id="channelDescription">A vibrant young church passionate about worship, fellowship, and spiritual growth in Mengo, Uganda. Join us live every Sunday!</p>
+                        <div class="channel-stats">
+                            <span id="subscriberCount">Live subscribers</span>
+                            <span id="videoCount">Live videos</span>
+                        </div>
+                    </div>
+                    <div class="subscribe-section">
+                        <div class="g-ytsubscribe" data-channel="UCudjnJA73atjNDKYn_b79Mg" data-layout="full" data-count="default"></div>
+                        <a href="https://www.youtube.com/@st.johnschapelmengo?sub_confirmation=1" target="_blank" class="btn">Subscribe for Updates</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Phone: +256 788 806 009</p>
+                <p>Email: <a href="mailto:stjohnschapelmengo@gmail.com">stjohnschapelmengo@gmail.com</a></p>
+                <p>Location: Mengo, Uganda</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="prayer.html">Prayer</a></li>
+                    <li><a href="giving.html">Give Online</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Service Times</h4>
+                <p>Sunday Worship: 9:00 AM</p>
+                <p>Tuesday Bible Study: 4:30-6pm</p>
+                <p>Worship Evening: Last Friday of month</p>
+                <p><strong>Special: Christmas Production - Nov 27th, 6:00 PM</strong></p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <a href="https://www.instagram.com/stjohnschapel_mengo?igsh=bXRwZGNxbzIzdGk1" target="_blank">Instagram</a><br>
+                <a href="https://www.tiktok.com/@st..johns.chapel?_r=1&_t=ZM-91I4IBGMUga" target="_blank">TikTok</a><br>
+                <a href="https://www.youtube.com/@st.johnschapelmengo" target="_blank">YouTube</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 St. Johns Chapel Mengo. All rights reserved. | Christmas Production 2025 - November 27th | <a href="https://www.youtube.com/@st.johnschapelmengo" target="_blank" style="color: #60a5fa;">Watch Live on YouTube</a></p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 14L12 9L17 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        // Christmas Production Countdown Timer
+        function updateCountdown() {
+            const eventDate = new Date('2025-11-27T18:00:00'); // November 27, 2025 at 6:00 PM
+            const now = new Date();
+            const difference = eventDate - now;
+
+            if (difference > 0) {
+                const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+                document.getElementById('days').textContent = days;
+                document.getElementById('hours').textContent = hours;
+                document.getElementById('minutes').textContent = minutes;
+                document.getElementById('seconds').textContent = seconds;
+            } else {
+                document.querySelector('.countdown-container').innerHTML = '<h2 style="color: #fbbf24; font-size: 2.5rem;">🎉 The Christmas Production is Here! 🎉</h2>';
+            }
+        }
+
+        // Update countdown every second
+        setInterval(updateCountdown, 1000);
+        updateCountdown(); // Initial call
+    </script>
+</body>
+</html>
