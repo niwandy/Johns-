@@ -1,179 +1,317 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - St. Johns Chapel Mengo Senior School</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>Contact Us - St Johns Chapel Mengo</title>
+  <meta name="description" content="Get in touch with St Johns Chapel Mengo. Find our location, service times, and contact information. We'd love to hear from you.">
+  <meta name="keywords" content="contact church, st johns chapel mengo, kampala church contact">
+  <meta name="author" content="St Johns Chapel Mengo">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Contact Us - St Johns Chapel Mengo">
+  <meta property="og:description" content="Find our location and get in touch with our church community.">
+  <meta property="og:image" content="https://www.stjohnschapelmengo.com/assets/og-image.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.stjohnschapelmengo.com/contact.html">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Us - St Johns Chapel Mengo">
+  <meta name="twitter:description" content="Find our location and get in touch with our church community.">
+  <meta name="twitter:image" content="https://www.stjohnschapelmengo.com/assets/og-image.png">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://www.stjohnschapelmengo.com/contact.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpg" href="img/logo.jpg">
+  <link rel="apple-touch-icon" href="img/logo.jpg">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6DFDG158WS');
+  </script>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Christmas Message Banner -->
-    <div class="christmas-banner">
-        <div class="banner-content">
-            🎄✨ WISHING YOU ALL A VERY MERRY CHRISTMAS AND A PROSPEROUS NEW YEAR! 🎅🎁 May God's blessings fill your life with joy, peace, and prosperity! ✨🎄
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.jpg" alt="St Johns Chapel Mengo Logo" class="navbar-logo" style="height: 40px;">
+                <div class="church-text">
+                    <strong><span class="church-main">St Johns</span><br class="d-lg-none"><span class="church-sub d-none d-lg-inline"> Chapel </span><span class="church-sub">Chapel Mengo</span></strong>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" id="nav-home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" id="nav-about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ministries.html" id="nav-ministries">Ministries</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="nav-programs" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Programs
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="programs.html">Programs & Services</a></li>
+                            <li><a class="dropdown-item" href="events.html">Events</a></li>
+                            <li><a class="dropdown-item" href="sermons.html">Sermons</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html" id="nav-contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="contact-header">
+            <div class="container">
+                <div class="text-center">
+                    <h1 class="display-4 fw-bold text-white mb-4">Get in Touch</h1>
+                    <p class="lead max-width-600 mx-auto">We'd love to hear from you. Whether you're seeking spiritual guidance, want to join our community, or need information about our services, we're here for you.</p>
+                    <div class="mt-4">
+                        <a href="#contact-form" class="btn btn-primary btn-lg me-3">
+                            <i class="fas fa-envelope me-2"></i>Send Message
+                        </a>
+                        <a href="#contact-info" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-info-circle me-2"></i>Contact Info
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form & Info -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-5">
+                    <!-- Contact Form -->
+                    <div class="col-lg-8 animate-on-scroll">
+                        <div class="card shadow">
+                            <div class="card-body p-5">
+                                <h3 class="card-title mb-4">Send us a Message</h3>
+                                <form id="contact-form" method="post" data-validate="true">
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="name" class="form-label">Full Name</label>
+                                            <input type="text" class="form-control" id="name" name="name" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="email" class="form-label">Email Address</label>
+                                            <input type="email" class="form-control" id="email" name="email" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="message" class="form-label">Message</label>
+                                            <textarea class="form-control" id="message" name="message" rows="6" placeholder="Tell us about your event needs..." required></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <button type="submit" class="btn btn-submit">Send Message</button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="col-lg-4">
+                        <div class="animate-on-scroll">
+                            <h4 class="mb-4">Contact Information</h4>
+
+                            <div class="mb-4">
+                                <h6 class="text-primary"><i class="fas fa-phone me-2"></i>Phone</h6>
+                                <p class="mb-0">+256 750 691 819</p>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="text-primary"><i class="fas fa-envelope me-2"></i>Email</h6>
+                                <p class="mb-0">info@stjohnschapelmengo.org</p>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="text-primary"><i class="fas fa-clock me-2"></i>Office Hours</h6>
+                                <p class="mb-1">Monday - Friday: 9:00 AM - 5:00 PM</p>
+                                <p class="mb-0">Sunday: 8:00 AM - 12:00 PM</p>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="text-primary"><i class="fas fa-qrcode me-2"></i>Quick Access</h6>
+                                <p class="mb-2">Scan for instant contact</p>
+                                <img src="img/qr-code.png" alt="QR Code for quick contact" class="img-fluid rounded qr-code-hover" style="max-width: 120px; cursor: pointer;">
+                            </div>
+                        </div>
+
+                        <!-- Quick Actions -->
+                        <div class="animate-on-scroll">
+                            <h4 class="mb-4">Quick Actions</h4>
+                            <div class="d-grid gap-2">
+                                <a href="#bookingModal" class="btn btn-primary" data-bs-toggle="modal">
+                                    <i class="fas fa-calendar me-2"></i>Book an Event
+                                </a>
+                                <a href="programs.html" class="btn btn-outline-primary">
+                                    <i class="fas fa-list me-2"></i>View Services
+                                </a>
+                                <a href="https://wa.me/256750691819" target="_blank" class="btn btn-success">
+                                    <i class="fab fa-whatsapp me-2"></i>WhatsApp Chat
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Modal -->
+        <div class="modal fade" id="bookingModal" tabindex="-1">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Contact Us</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="booking-form" data-validate="true">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" name="client_name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" name="client_email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-control" name="client_phone" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Inquiry Type</label>
+                                    <select class="form-select" name="inquiry_type" required>
+                                        <option value="">Choose type</option>
+                                        <option value="membership">Church Membership</option>
+                                        <option value="ministry">Join Ministry</option>
+                                        <option value="service">Plan Service</option>
+                                        <option value="general">General Inquiry</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Message</label>
+                                    <textarea class="form-control" name="special_requests" rows="3" placeholder="How can we help you?..."></textarea>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                                <button type="submit" class="btn btn-submit">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- QR Code Modal -->
+    <div class="modal fade" id="qrModal" tabindex="-1" aria-labelledby="qrModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="qrModalLabel">Quick Access QR Code</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/qr-code.png" alt="QR Code for quick contact" class="img-fluid" style="max-width: 300px;">
+                    <p class="mt-3">Scan this QR code for instant contact with Glitters & Giggles</p>
+                </div>
+            </div>
         </div>
     </div>
 
-    <header>
-        <nav>
-            <div class="logo">
-                <h1>St. Johns Chapel Mengo</h1>
-            </div>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="prayer.html">Prayer</a></li>
-                <li><a href="giving.html">Give Online</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <section class="hero">
-        <div class="hero-content">
-            <h2>Contact Us</h2>
-            <p>Get in touch with our community</p>
-        </div>
-    </section>
-
-    <section id="contact-content">
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-5 mt-5">
         <div class="container">
-            <h2>Get In Touch</h2>
-            <p class="contact-intro">We'd love to hear from you! Whether you're interested in joining our community, have questions about our services, or want to get involved in our outreach programs, don't hesitate to reach out.</p>
-
-            <div class="contact-info">
-                <div class="contact-item">
-                    <h3>📞 Phone</h3>
-                    <p>+256 788 806 009</p>
-                    <p>Call us anytime for immediate assistance or to ask questions about our services.</p>
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="img/logo.jpg" alt="St Johns Chapel Mengo Logo" class="footer-logo mb-3" style="height: 50px;">
+                    <h5>St Johns Chapel Mengo</h5>
+                    <p>A welcoming Christian community in Kampala, dedicated to worship, fellowship, and service to our neighbors.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/stjohnschapelmengo" target="_blank" class="text-light me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/stjohnschapelmengo" target="_blank" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/256750691819" target="_blank" class="text-light me-3" title="Chat with us on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.youtube.com/stjohnschapelmengo" target="_blank" class="text-light me-3" title="Watch our sermons on YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
                 </div>
-                <div class="contact-item">
-                    <h3>✉️ Email</h3>
-                    <p><a href="mailto:stjohnschapelmengo@gmail.com">stjohnschapelmengo@gmail.com</a></p>
-                    <p>Send us an email for inquiries, prayer requests, or general information. We typically respond within 24 hours.</p>
-                </div>
-                <div class="contact-item">
-                    <h3>📍 Location</h3>
-                    <p>St. Johns Chapel Mengo Senior School</p>
-                    <p>Mengo, Uganda</p>
-                    <p>Located in the heart of Mengo, easily accessible to the local community.</p>
-                </div>
-                <div class="contact-item">
-                    <h3>🌐 Social Media</h3>
-                    <p>Follow us for updates, announcements, and community highlights:</p>
-                    <ul>
-                        <li><a href="https://www.instagram.com/stjohnschapel_mengo?igsh=bXRwZGNxbzIzdGk1" target="_blank">📷 Instagram</a> - Daily updates and photos</li>
-                        <li><a href="https://www.tiktok.com/@st..johns.chapel?_r=1&_t=ZM-91I4IBGMUga" target="_blank">🎵 TikTok</a> - Short videos and worship content</li>
-                        <li><a href="https://www.youtube.com/@st.johnschapelmengo" target="_blank">🎥 YouTube</a> - Sermons and worship services</li>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="ministries.html" class="text-light">Our Ministries</a></li>
+                        <li><a href="programs.html" class="text-light">Programs & Services</a></li>
+                        <li><a href="events.html" class="text-light">Events</a></li>
+                        <li><a href="sermons.html" class="text-light">Sermons</a></li>
+                        <li><a href="contact.html" class="text-light">Contact Us</a></li>
                     </ul>
                 </div>
-            </div>
-
-            <div class="contact-form">
-                <h3>Send us a message</h3>
-                <p>Fill out the form below and we'll get back to you as soon as possible.</p>
-                <form action="#" method="post">
-                    <div class="form-group">
-                        <label for="name">Name *</label>
-                        <input type="text" id="name" name="name" required placeholder="Your full name">
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email *</label>
-                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
-                    </div>
-                    <div class="form-group">
-                        <label for="phone">Phone (Optional)</label>
-                        <input type="tel" id="phone" name="phone" placeholder="+256 XXX XXX XXX">
-                    </div>
-                    <div class="form-group">
-                        <label for="subject">Subject</label>
-                        <select id="subject" name="subject">
-                            <option value="">Select a topic</option>
-                            <option value="general">General Inquiry</option>
-                            <option value="services">Service Information</option>
-                            <option value="volunteer">Volunteer Opportunities</option>
-                            <option value="prayer">Prayer Request</option>
-                            <option value="feedback">Feedback</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message *</label>
-                        <textarea id="message" name="message" rows="6" required placeholder="Tell us how we can help you..."></textarea>
-                    </div>
-                    <button type="submit" class="btn">Send Message</button>
-                </form>
-            </div>
-
-            <div class="visit-info">
-                <h3>Plan Your Visit</h3>
-                <div class="visit-details">
-                    <div class="visit-item">
-                        <h4>🕒 Service Times</h4>
-                        <ul>
-                            <li><strong>Sunday Worship:</strong> Every Sunday at 9:00 AM</li>
-                            <li><strong>Bible Study:</strong> Tuesdays 4:30-6:00 PM</li>
-                            <li><strong>Worship Evening:</strong> Last Friday of each month</li>
-                        </ul>
-                    </div>
-                    <div class="visit-item">
-                        <h4>📺 Watch Live Online</h4>
-                        <p>Can't make it in person? Join us live on YouTube every Sunday!</p>
-                        <a href="https://www.youtube.com/@st.johnschapelmengo" target="_blank" class="btn">🔴 Watch Live Stream</a>
-                    </div>
-                    <div class="visit-item">
-                        <h4>💡 What to Expect</h4>
-                        <ul>
-                            <li>Contemporary worship music</li>
-                            <li>Relevant biblical teaching</li>
-                            <li>Friendly, welcoming community</li>
-                            <li>Youth-focused atmosphere</li>
-                            <li>Casual dress code</li>
-                        </ul>
-                    </div>
+                <div class="col-md-4">
+                    <h5>Service Times</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-clock me-2"></i>Sunday Service: 10:00 AM</li>
+                        <li><i class="fas fa-clock me-2"></i>Wednesday Prayer: 7:00 PM</li>
+                        <li><i class="fas fa-clock me-2"></i>Bible Study: Friday 6:00 PM</li>
+                    </ul>
+                    <p><i class="fas fa-phone me-2"></i>+256 750 691 819</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@stjohnschapelmengo.org</p>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>Contact Us</h4>
-                <p>Phone: +256 788 806 009</p>
-                <p>Email: <a href="mailto:stjohnschapelmengo@gmail.com">stjohnschapelmengo@gmail.com</a></p>
-                <p>Location: Mengo, Uganda</p>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2025 St Johns Chapel Mengo. All rights reserved.</p>
             </div>
-            <div class="footer-section">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="prayer.html">Prayer</a></li>
-                    <li><a href="giving.html">Give Online</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>Service Times</h4>
-                <p>Sunday Worship: 9:00 AM</p>
-                <p>Tuesday Bible Study: 4:30-6pm</p>
-                <p>Worship Evening: Last Friday of month</p>
-                <p><strong>🔴 Live on YouTube every Sunday</strong></p>
-            </div>
-            <div class="footer-section">
-                <h4>Follow Us</h4>
-                <a href="https://www.instagram.com/stjohnschapel_mengo?igsh=bXRwZGNxbzIzdGk1" target="_blank">Instagram</a><br>
-                <a href="https://www.tiktok.com/@st..johns.chapel?_r=1&_t=ZM-91I4IBGMUga" target="_blank">TikTok</a><br>
-                <a href="https://www.youtube.com/@st.johnschapelmengo" target="_blank">YouTube</a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2023 St. Johns Chapel Mengo. All rights reserved. | <a href="https://www.youtube.com/@st.johnschapelmengo" target="_blank" style="color: #60a5fa;">Watch Live on YouTube</a></p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- WhatsApp Widget -->
+    <div id="whatsapp-widget" class="whatsapp-widget">
+        <a href="https://wa.me/256750691819" target="_blank" class="whatsapp-link" title="Chat with us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
 </body>
 </html>

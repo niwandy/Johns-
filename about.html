@@ -1,268 +1,1332 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - St. Johns Chapel Mengo Senior School</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>About Us - St Johns Chapel Mengo</title>
+  <meta name="description" content="Learn about St Johns Chapel Mengo, our mission, vision, and the community we serve in Kampala. Join our Christian fellowship.">
+  <meta name="keywords" content="about church, st johns chapel mengo, christian community, kampala church">
+  <meta name="author" content="St Johns Chapel Mengo">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="About Us - St Johns Chapel Mengo">
+  <meta property="og:description" content="Learn about our Christian community and mission in Kampala.">
+  <meta property="og:image" content="https://www.stjohnschapelmengo.com/assets/og-image.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.stjohnschapelmengo.com/about.html">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Us - St Johns Chapel Mengo">
+  <meta name="twitter:description" content="Learn about our Christian community and mission in Kampala.">
+  <meta name="twitter:image" content="https://www.stjohnschapelmengo.com/assets/og-image.png">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://www.stjohnschapelmengo.com/about.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpg" href="img/logo.jpg">
+  <link rel="apple-touch-icon" href="img/logo.jpg">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6DFDG158WS');
+  </script>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Christmas Message Banner -->
-    <div class="christmas-banner">
-        <div class="banner-content">
-            🎄✨ WISHING YOU ALL A VERY MERRY CHRISTMAS AND A PROSPEROUS NEW YEAR! 🎅🎁 May God's blessings fill your life with joy, peace, and prosperity! ✨🎄
-        </div>
-    </div>
-
-    <header>
-        <nav>
-            <div class="logo">
-                <h1>St. Johns Chapel Mengo</h1>
-            </div>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="prayer.html">Prayer</a></li>
-                <li><a href="giving.html">Give Online</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <section class="hero">
-        <div class="hero-content">
-            <h2>About St. Johns Chapel Mengo</h2>
-            <p>Discover our story and mission</p>
-        </div>
-    </section>
-
-    <section id="about-content">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
         <div class="container">
-            <h2>Our Story</h2>
-            <p>St. Johns Chapel Mengo is a vibrant, youth-centered church located in the heart of Mengo, Uganda. Founded with a vision to reach and disciple young people, we've grown into a dynamic community where faith, worship, and fellowship come alive. With an average age of just 18 years, we're not just a church – we're a movement of young believers passionate about Jesus Christ.</p>
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.jpg" alt="St Johns Chapel Mengo Logo" class="navbar-logo" style="height: 40px;">
+                <div class="church-text">
+                    <strong><span class="church-main">St Johns</span><br class="d-lg-none"><span class="church-sub d-none d-lg-inline"> Chapel </span><span class="church-sub">Chapel Mengo</span></strong>
+                </div>
+            </a>
 
-            <div class="story-grid">
-                <div class="story-text">
-                    <h3>Who We Are</h3>
-                    <p>We're a community of young adults who believe that church should be exciting, relevant, and life-changing. Our services feature contemporary worship music that resonates with today's generation, combined with solid biblical teaching that addresses real-life issues.</p>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-                    <h3>What Makes Us Different</h3>
-                    <ul>
-                        <li><strong>Youth-Focused:</strong> Everything we do is designed for and by young people</li>
-                        <li><strong>Contemporary Worship:</strong> Modern music meets timeless truth</li>
-                        <li><strong>Authentic Community:</strong> Real relationships, genuine fellowship</li>
-                        <li><strong>Local Impact:</strong> Serving Mengo and surrounding communities</li>
-                        <li><strong>Growth Mindset:</strong> Constantly learning and evolving together</li>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" id="nav-home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" id="nav-about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ministries.html" id="nav-ministries">Ministries</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="nav-programs" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Programs
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="programs.html">Programs & Services</a></li>
+                            <li><a class="dropdown-item" href="events.html">Events</a></li>
+                            <li><a class="dropdown-item" href="sermons.html">Sermons</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html" id="nav-contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="about-header">
+            <div class="container">
+                <div class="text-center">
+                    <h1 class="display-4 fw-bold text-white mb-4">About Us</h1>
+                    <p class="lead max-width-600 mx-auto">A Christ-centered community of faith, love, and purpose, dedicated to worship, fellowship, and service.</p>
+                    <div class="mt-4">
+                        <a href="#beliefs" class="btn btn-primary btn-lg me-3">
+                            <i class="fas fa-heart me-2"></i>Our Beliefs
+                        </a>
+                        <a href="#leadership" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-user-tie me-2"></i>Meet the Pastors
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Who We Are -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="who-we-are-content">
+                            <div class="section-icon mb-4">
+                                <i class="fas fa-church text-primary"></i>
+                            </div>
+                            <h2 class="display-5 fw-bold text-primary mb-4">Who We Are</h2>
+                            <p class="lead text-muted mb-4">
+                                We are a family of believers who love God, follow Jesus, and serve our community.
+                                At St Johns Chapel Mengo, we welcome people from every background to experience the transforming power of God's Word.
+                            </p>
+                            <p class="text-muted mb-4">
+                                Our church is built on the foundation of Christ's love, where every member is valued,
+                                every voice is heard, and every life is touched by God's grace. We are more than a building –
+                                we are a living community of faith.
+                            </p>
+                            <div class="highlight-box">
+                                <i class="fas fa-quote-left text-primary fs-1 opacity-25"></i>
+                                <p class="mb-0 fst-italic">"A place where faith comes alive and community thrives."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="who-we-are-visual">
+                            <img src="img/worship-service.jpg" alt="Our church community in worship" class="img-fluid rounded shadow-lg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission, Vision & Core Values -->
+        <section class="py-5">
+            <div class="container">
+                <div class="section-intro text-center mb-5">
+                    <h2 class="display-5 fw-bold text-primary mb-3">Our Mission, Vision & Core Values</h2>
+                    <p class="lead text-muted">The foundation that guides our faith community</p>
+                </div>
+
+                <!-- Mission & Vision -->
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-6">
+                        <div class="mission-vision-card modern-card text-center">
+                            <div class="card-icon-wrapper mb-4">
+                                <div class="card-icon bg-primary">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                            </div>
+                            <h3 class="card-title">Our Mission</h3>
+                            <p class="card-description">To worship God, nurture spiritual growth, and serve our community with compassion, bringing hope and healing through faith in Jesus Christ.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="mission-vision-card modern-card text-center">
+                            <div class="card-icon-wrapper mb-4">
+                                <div class="card-icon bg-success">
+                                    <i class="fas fa-eye"></i>
+                                </div>
+                            </div>
+                            <h3 class="card-title">Our Vision</h3>
+                            <p class="card-description">To be a beacon of hope and love in Mengo, transforming lives through Christ's teachings, building strong families, and making a lasting impact in our community.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Core Values -->
+                <div class="core-values">
+                    <h3 class="text-center mb-4 fw-bold">Our Core Values</h3>
+                    <div class="row g-4">
+                        <div class="col-lg-3 col-md-6">
+                            <div class="value-card modern-card text-center">
+                                <div class="value-icon mb-3">
+                                    <i class="fas fa-heart text-danger fs-1"></i>
+                                </div>
+                                <h5 class="value-title">Love</h5>
+                                <p class="value-description">Unconditional love for God, each other, and our community as Christ commanded.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="value-card modern-card text-center">
+                                <div class="value-icon mb-3">
+                                    <i class="fas fa-pray text-primary fs-1"></i>
+                                </div>
+                                <h5 class="value-title">Faith</h5>
+                                <p class="value-description">Deep commitment to Christ and biblical teachings that guide our daily lives.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="value-card modern-card text-center">
+                                <div class="value-icon mb-3">
+                                    <i class="fas fa-hands-helping text-warning fs-1"></i>
+                                </div>
+                                <h5 class="value-title">Service</h5>
+                                <p class="value-description">Dedicated to serving others and making a positive impact in our community.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="value-card modern-card text-center">
+                                <div class="value-icon mb-3">
+                                    <i class="fas fa-users text-success fs-1"></i>
+                                </div>
+                                <h5 class="value-title">Community</h5>
+                                <p class="value-description">Building strong relationships and fellowship among believers.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="value-card modern-card text-center">
+                                <div class="value-icon mb-3">
+                                    <i class="fas fa-bible text-info fs-1"></i>
+                                </div>
+                                <h5 class="value-title">Scripture</h5>
+                                <p class="value-description">Grounded in God's Word as our ultimate authority and guide.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="value-card modern-card text-center">
+                                <div class="value-icon mb-3">
+                                    <i class="fas fa-seedling text-secondary fs-1"></i>
+                                </div>
+                                <h5 class="value-title">Growth</h5>
+                                <p class="value-description">Continuous spiritual growth and discipleship in faith.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="value-card modern-card text-center">
+                                <div class="value-icon mb-3">
+                                    <i class="fas fa-dove text-primary fs-1"></i>
+                                </div>
+                                <h5 class="value-title">Hope</h5>
+                                <p class="value-description">Sharing the hope of Christ with everyone we encounter.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="value-card modern-card text-center">
+                                <div class="value-icon mb-3">
+                                    <i class="fas fa-handshake text-success fs-1"></i>
+                                </div>
+                                <h5 class="value-title">Unity</h5>
+                                <p class="value-description">United in Christ, celebrating our diversity in worship.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statement of Faith -->
+        <section id="beliefs" class="py-5 bg-light">
+            <div class="container">
+                <div class="section-intro text-center mb-5">
+                    <h2 class="display-5 fw-bold text-primary mb-3">Statement of Faith</h2>
+                    <p class="lead text-muted">What We Believe</p>
+                </div>
+
+                <div class="accordion faith-accordion" id="faithAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faith1">
+                                <i class="fas fa-cross me-3 text-primary"></i>The Trinity
+                            </button>
+                        </h2>
+                        <div id="faith1" class="accordion-collapse collapse show" data-bs-parent="#faithAccordion">
+                            <div class="accordion-body">
+                                We believe in one God who eternally exists in three persons: Father, Son, and Holy Spirit. Each person is fully God, co-equal, and co-eternal.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faith2">
+                                <i class="fas fa-heart me-3 text-danger"></i>Salvation Through Jesus
+                            </button>
+                        </h2>
+                        <div id="faith2" class="accordion-collapse collapse" data-bs-parent="#faithAccordion">
+                            <div class="accordion-body">
+                                We believe that Jesus Christ is the Son of God, fully divine and fully human, who died on the cross for our sins and rose again on the third day. Salvation comes through faith in Jesus Christ alone.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faith3">
+                                <i class="fas fa-book-open me-3 text-info"></i>The Bible
+                            </button>
+                        </h2>
+                        <div id="faith3" class="accordion-collapse collapse" data-bs-parent="#faithAccordion">
+                            <div class="accordion-body">
+                                We believe the Bible is God's inspired Word, written by human authors under the supernatural guidance of the Holy Spirit. It is the ultimate authority for Christian faith and practice.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faith4">
+                                <i class="fas fa-wind me-3 text-success"></i>The Holy Spirit
+                            </button>
+                        </h2>
+                        <div id="faith4" class="accordion-collapse collapse" data-bs-parent="#faithAccordion">
+                            <div class="accordion-body">
+                                We believe in the Holy Spirit who indwells believers, empowers them for service, and produces spiritual fruit in their lives. The Spirit enables us to live godly lives and use spiritual gifts for building up the church.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faith5">
+                                <i class="fas fa-users me-3 text-warning"></i>Christian Community
+                            </button>
+                        </h2>
+                        <div id="faith5" class="accordion-collapse collapse" data-bs-parent="#faithAccordion">
+                            <div class="accordion-body">
+                                We believe the church is the body of Christ, consisting of all believers worldwide. We are called to gather regularly for worship, fellowship, teaching, and service.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faith6">
+                                <i class="fas fa-water me-3 text-primary"></i>Baptism & Holy Communion
+                            </button>
+                        </h2>
+                        <div id="faith6" class="accordion-collapse collapse" data-bs-parent="#faithAccordion">
+                            <div class="accordion-body">
+                                We believe in baptism by immersion as a public declaration of faith, and Holy Communion as a remembrance of Christ's sacrifice and celebration of our unity in Him.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faith7">
+                                <i class="fas fa-bullhorn me-3 text-danger"></i>Evangelism & Discipleship
+                            </button>
+                        </h2>
+                        <div id="faith7" class="accordion-collapse collapse" data-bs-parent="#faithAccordion">
+                            <div class="accordion-body">
+                                We believe we are called to share the gospel with the world and make disciples of all nations, teaching them to obey everything Jesus commanded.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story (Interactive Story Cards) -->
+        <section class="py-5 story-section">
+            <div class="container">
+                <div class="section-intro text-center mb-5">
+                    <div class="section-icon mb-4">
+                        <i class="fas fa-book-open text-primary"></i>
+                    </div>
+                    <h2 class="display-5 fw-bold text-primary mb-3">Our Story</h2>
+                    <p class="lead text-muted max-width-600 mx-auto">A journey of faith, growth, and community told through the chapters of our shared history</p>
+                </div>
+
+                <div class="story-grid">
+                    <!-- Chapter 1 -->
+                    <div class="story-card story-card-large" data-chapter="1">
+                        <div class="story-card-inner">
+                            <div class="story-card-front">
+                                <div class="story-image-container">
+                                    <img src="img/service-cultural.jpg" alt="Church founding" class="story-image">
+                                    <div class="story-overlay">
+                                        <div class="story-chapter-number">01</div>
+                                        <div class="story-year-badge">1998</div>
+                                    </div>
+                                </div>
+                                <div class="story-content">
+                                    <h3 class="story-title">The Beginning</h3>
+                                    <p class="story-preview">Our story began with a small group of believers...</p>
+                                    <div class="story-read-more">
+                                        <span>Read Chapter</span>
+                                        <i class="fas fa-arrow-right ms-2"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="story-card-back">
+                                <div class="story-detail">
+                                    <div class="story-header">
+                                        <div class="story-chapter">Chapter 1</div>
+                                        <div class="story-year">1998</div>
+                                    </div>
+                                    <h4>Church Founded</h4>
+                                    <p>St Johns Chapel Mengo began as a small house fellowship with a vision to create a welcoming Christian community in Kampala. What started as gatherings in homes quickly grew into something much more significant.</p>
+                                    <div class="story-quote">
+                                        <i class="fas fa-quote-left text-primary opacity-25"></i>
+                                        <p>"Where two or three gather in my name, there am I with them." - Matthew 18:20</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chapter 2 -->
+                    <div class="story-card" data-chapter="2">
+                        <div class="story-card-inner">
+                            <div class="story-card-front">
+                                <div class="story-image-container">
+                                    <img src="img/gallery-2.jpg" alt="First building" class="story-image">
+                                    <div class="story-overlay">
+                                        <div class="story-chapter-number">02</div>
+                                        <div class="story-year-badge">2004</div>
+                                    </div>
+                                </div>
+                                <div class="story-content">
+                                    <h3 class="story-title">Finding Our Home</h3>
+                                    <p class="story-preview">A permanent place to call our own...</p>
+                                </div>
+                            </div>
+                            <div class="story-card-back">
+                                <div class="story-detail">
+                                    <div class="story-header">
+                                        <div class="story-chapter">Chapter 2</div>
+                                        <div class="story-year">2004</div>
+                                    </div>
+                                    <h4>First Building Completed</h4>
+                                    <p>After years of faithful service in homes, we completed our first dedicated church building. This milestone provided a permanent home for worship, fellowship, and community gatherings.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chapter 3 -->
+                    <div class="story-card" data-chapter="3">
+                        <div class="story-card-inner">
+                            <div class="story-card-front">
+                                <div class="story-image-container">
+                                    <img src="img/gallery-3.jpg" alt="Youth ministry" class="story-image">
+                                    <div class="story-overlay">
+                                        <div class="story-chapter-number">03</div>
+                                        <div class="story-year-badge">2015</div>
+                                    </div>
+                                </div>
+                                <div class="story-content">
+                                    <h3 class="story-title">Youth Awakening</h3>
+                                    <p class="story-preview">Investing in the next generation...</p>
+                                </div>
+                            </div>
+                            <div class="story-card-back">
+                                <div class="story-detail">
+                                    <div class="story-header">
+                                        <div class="story-chapter">Chapter 3</div>
+                                        <div class="story-year">2015</div>
+                                    </div>
+                                    <h4>Youth Ministry Launched</h4>
+                                    <p>We expanded our ministry to include dedicated programs for youth, focusing on spiritual growth, leadership development, and community service. This marked a new era of generational discipleship.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chapter 4 -->
+                    <div class="story-card story-card-wide" data-chapter="4">
+                        <div class="story-card-inner">
+                            <div class="story-card-front">
+                                <div class="story-image-container">
+                                    <img src="img/gallery-4.jpg" alt="Online ministry" class="story-image">
+                                    <div class="story-overlay">
+                                        <div class="story-chapter-number">04</div>
+                                        <div class="story-year-badge">2020</div>
+                                    </div>
+                                </div>
+                                <div class="story-content">
+                                    <h3 class="story-title">Digital Discipleship</h3>
+                                    <p class="story-preview">Embracing technology to spread God's Word...</p>
+                                    <div class="story-read-more">
+                                        <span>Read Chapter</span>
+                                        <i class="fas fa-arrow-right ms-2"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="story-card-back">
+                                <div class="story-detail">
+                                    <div class="story-header">
+                                        <div class="story-chapter">Chapter 4</div>
+                                        <div class="story-year">2020</div>
+                                    </div>
+                                    <h4>Online Ministry Begins</h4>
+                                    <p>Adapting to global changes, we launched online services and digital ministry platforms. This allowed us to reach more people with God's Word and maintain community connections during challenging times.</p>
+                                    <div class="story-stats">
+                                        <div class="stat-item">
+                                            <div class="stat-number">5000+</div>
+                                            <div class="stat-label">Online Views</div>
+                                        </div>
+                                        <div class="stat-item">
+                                            <div class="stat-number">50+</div>
+                                            <div class="stat-label">Countries Reached</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chapter 5 -->
+                    <div class="story-card story-card-tall" data-chapter="5">
+                        <div class="story-card-inner">
+                            <div class="story-card-front">
+                                <div class="story-image-container">
+                                    <img src="img/gallery-5.jpg" alt="Community outreach" class="story-image">
+                                    <div class="story-overlay">
+                                        <div class="story-chapter-number">05</div>
+                                        <div class="story-year-badge">2023</div>
+                                    </div>
+                                </div>
+                                <div class="story-content">
+                                    <h3 class="story-title">Community Impact</h3>
+                                    <p class="story-preview">Expanding our reach and service...</p>
+                                </div>
+                            </div>
+                            <div class="story-card-back">
+                                <div class="story-detail">
+                                    <div class="story-header">
+                                        <div class="story-chapter">Chapter 5</div>
+                                        <div class="story-year">2023</div>
+                                    </div>
+                                    <h4>Community Expansion</h4>
+                                    <p>We expanded our community outreach programs, including food distribution, medical care support, and educational initiatives. Our commitment to serving others continues to grow stronger each year.</p>
+                                    <div class="story-milestones">
+                                        <div class="milestone">
+                                            <i class="fas fa-utensils text-warning"></i>
+                                            <span>Food Bank Program</span>
+                                        </div>
+                                        <div class="milestone">
+                                            <i class="fas fa-heartbeat text-danger"></i>
+                                            <span>Medical Outreach</span>
+                                        </div>
+                                        <div class="milestone">
+                                            <i class="fas fa-graduation-cap text-info"></i>
+                                            <span>Education Support</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Story Navigation -->
+                <div class="story-navigation">
+                    <button class="story-nav-btn" id="prevChapter">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="story-indicators">
+                        <span class="indicator active" data-chapter="1"></span>
+                        <span class="indicator" data-chapter="2"></span>
+                        <span class="indicator" data-chapter="3"></span>
+                        <span class="indicator" data-chapter="4"></span>
+                        <span class="indicator" data-chapter="5"></span>
+                    </div>
+                    <button class="story-nav-btn" id="nextChapter">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Meet Our Pastors & Leadership -->
+        <section id="leadership" class="py-5 bg-light">
+            <div class="container">
+                <div class="section-intro text-center mb-5">
+                    <h2 class="display-5 fw-bold text-primary mb-3">Meet Our Pastors & Leadership</h2>
+                    <p class="lead text-muted">The spiritual leaders guiding our congregation</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="leader-card modern-card">
+                            <div class="leader-header">
+                                <img src="img/pastor-1.jpg" alt="Senior Pastor" class="leader-photo">
+                                <div class="leader-info">
+                                    <h4 class="leader-name">Pastor John Smith</h4>
+                                    <p class="leader-title text-primary">Senior Pastor</p>
+                                </div>
+                            </div>
+                            <div class="leader-content">
+                                <p class="leader-bio">With over 15 years of ministry experience, Pastor John leads our congregation with wisdom, compassion, and dedication to God's Word. His passion is helping people discover their purpose in Christ.</p>
+                                <div class="favorite-scripture">
+                                    <strong>Favorite Scripture:</strong> "For I know the plans I have for you," declares the Lord. "Plans to prosper you and not to harm you, plans to give you hope and a future." - Jeremiah 29:11
+                                </div>
+                                <div class="leader-contact">
+                                    <a href="mailto:john@stjohnschapelmengo.org" class="btn btn-outline-primary btn-sm">
+                                        <i class="fas fa-envelope me-1"></i>Contact
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="leader-card modern-card">
+                            <div class="leader-header">
+                                <img src="img/pastor-2.jpg" alt="Associate Pastor" class="leader-photo">
+                                <div class="leader-info">
+                                    <h4 class="leader-name">Pastor Mary Johnson</h4>
+                                    <p class="leader-title text-success">Associate Pastor</p>
+                                </div>
+                            </div>
+                            <div class="leader-content">
+                                <p class="leader-bio">Pastor Mary oversees our children's and family ministries with a heart for nurturing young faith. Her ministry focuses on creating environments where families can grow together in Christ.</p>
+                                <div class="favorite-scripture">
+                                    <strong>Favorite Scripture:</strong> "Let the little children come to me, and do not hinder them, for the kingdom of heaven belongs to such as these." - Matthew 19:14
+                                </div>
+                                <div class="leader-contact">
+                                    <a href="mailto:mary@stjohnschapelmengo.org" class="btn btn-outline-success btn-sm">
+                                        <i class="fas fa-envelope me-1"></i>Contact
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="leader-card modern-card">
+                            <div class="leader-header">
+                                <img src="img/pastor-3.jpg" alt="Youth Pastor" class="leader-photo">
+                                <div class="leader-info">
+                                    <h4 class="leader-name">Pastor David Wilson</h4>
+                                    <p class="leader-title text-warning">Youth Pastor</p>
+                                </div>
+                            </div>
+                            <div class="leader-content">
+                                <p class="leader-bio">Pastor David connects with our youth through contemporary worship, relevant teaching, and authentic relationships. His ministry empowers young people to live out their faith boldly.</p>
+                                <div class="favorite-scripture">
+                                    <strong>Favorite Scripture:</strong> "Don't let anyone look down on you because you are young, but set an example for the believers in speech, in conduct, in love, in faith and in purity." - 1 Timothy 4:12
+                                </div>
+                                <div class="leader-contact">
+                                    <a href="mailto:david@stjohnschapelmengo.org" class="btn btn-outline-warning btn-sm">
+                                        <i class="fas fa-envelope me-1"></i>Contact
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="leader-card modern-card">
+                            <div class="leader-header">
+                                <img src="img/pastor-1.jpg" alt="Worship Leader" class="leader-photo">
+                                <div class="leader-info">
+                                    <h4 class="leader-name">Minister Grace Thompson</h4>
+                                    <p class="leader-title text-info">Worship & Music Minister</p>
+                                </div>
+                            </div>
+                            <div class="leader-content">
+                                <p class="leader-bio">Minister Grace leads our worship ministry with passion and excellence. Through music, choir, and creative arts, she helps our congregation encounter God's presence in worship.</p>
+                                <div class="favorite-scripture">
+                                    <strong>Favorite Scripture:</strong> "Sing to the Lord a new song; sing to the Lord, all the earth." - Psalm 96:1
+                                </div>
+                                <div class="leader-contact">
+                                    <a href="mailto:grace@stjohnschapelmengo.org" class="btn btn-outline-info btn-sm">
+                                        <i class="fas fa-envelope me-1"></i>Contact
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Community & Culture -->
+        <section class="py-5">
+            <div class="container">
+                <div class="section-intro text-center mb-5">
+                    <h2 class="display-5 fw-bold text-primary mb-3">Our Community & Culture</h2>
+                    <p class="lead text-muted">Experience the warmth and diversity of our faith family</p>
+                </div>
+
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-4">
+                        <div class="culture-card modern-card text-center">
+                            <div class="culture-icon mb-3">
+                                <i class="fas fa-music text-primary fs-1"></i>
+                            </div>
+                            <h5>Worship Style</h5>
+                            <p class="text-muted">Contemporary worship with traditional hymns, creating an atmosphere where everyone can connect with God through music and praise.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="culture-card modern-card text-center">
+                            <div class="culture-icon mb-3">
+                                <i class="fas fa-users text-success fs-1"></i>
+                            </div>
+                            <h5>Church Atmosphere</h5>
+                            <p class="text-muted">Family-focused and youth-active environment where people from all backgrounds feel welcome and valued.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="culture-card modern-card text-center">
+                            <div class="culture-icon mb-3">
+                                <i class="fas fa-hand-holding-heart text-warning fs-1"></i>
+                            </div>
+                            <h5>Community Engagement</h5>
+                            <p class="text-muted">Active in missions, charity work, music ministry, and community events that serve our neighbors and spread hope.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="culture-gallery">
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <div class="culture-image">
+                                <img src="img/gallery-church-1.jpg" alt="Sunday worship service" class="img-fluid rounded">
+                                <div class="image-caption">
+                                    <h6>Sunday Worship</h6>
+                                    <small>Weekly celebration of faith</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="culture-image">
+                                <img src="img/gallery-church-2.jpg" alt="Community fellowship gathering" class="img-fluid rounded">
+                                <div class="image-caption">
+                                    <h6>Fellowship Events</h6>
+                                    <small>Building relationships</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="culture-image">
+                                <img src="img/youth-group.jpg" alt="Youth ministry activities" class="img-fluid rounded">
+                                <div class="image-caption">
+                                    <h6>Youth Ministry</h6>
+                                    <small>Growing young faith</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ministry & Outreach Impact -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="section-intro text-center mb-5">
+                    <h2 class="display-5 fw-bold text-primary mb-3">Ministry & Outreach Impact</h2>
+                    <p class="lead text-muted">See how our ministries are making a difference</p>
+                </div>
+
+                <div class="impact-showcase">
+                    <div class="impact-services">
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="service-impact-card modern-card">
+                                    <h5 class="mb-3"><i class="fas fa-hospital me-2 text-danger"></i>Hospital Ministry</h5>
+                                    <p class="text-muted">Weekly visits to local hospitals, providing prayer, encouragement, and practical support to patients and their families.</p>
+                                    <div class="impact-stats">
+                                        <span class="badge bg-danger me-2">25+ Patients/Week</span>
+                                        <span class="badge bg-danger">5 Years Running</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="service-impact-card modern-card">
+                                    <h5 class="mb-3"><i class="fas fa-balance-scale me-2 text-warning"></i>Prison Ministry</h5>
+                                    <p class="text-muted">Monthly visits to correctional facilities, sharing hope, conducting Bible studies, and supporting rehabilitation efforts.</p>
+                                    <div class="impact-stats">
+                                        <span class="badge bg-warning me-2">40+ Inmates</span>
+                                        <span class="badge bg-warning">Monthly Programs</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="service-impact-card modern-card">
+                                    <h5 class="mb-3"><i class="fas fa-school me-2 text-success"></i>School Outreach</h5>
+                                    <p class="text-muted">Partnerships with local schools for character development programs, mentorship, and spiritual guidance for students.</p>
+                                    <div class="impact-stats">
+                                        <span class="badge bg-success me-2">3 Schools</span>
+                                        <span class="badge bg-success">200+ Students</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="service-impact-card modern-card">
+                                    <h5 class="mb-3"><i class="fas fa-globe-africa me-2 text-info"></i>Mission Trips</h5>
+                                    <p class="text-muted">Annual mission trips combining construction, medical care, and evangelism to serve communities in need both locally and abroad.</p>
+                                    <div class="impact-stats">
+                                        <span class="badge bg-info me-2">3 Trips/Year</span>
+                                        <span class="badge bg-info">15+ Participants</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonies of Life Transformation -->
+        <section class="py-5">
+            <div class="container">
+                <div class="section-intro text-center mb-5">
+                    <h2 class="display-5 fw-bold text-primary mb-3">Testimonies of Life Transformation</h2>
+                    <p class="lead text-muted">Real stories of faith, hope, and healing</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="testimony-card modern-card">
+                            <div class="testimony-content">
+                                <div class="testimony-quote mb-3">
+                                    <i class="fas fa-quote-left text-primary fs-1 opacity-25"></i>
+                                </div>
+                                <p class="testimony-text">"This church helped me find my purpose and rebuild my life. Through their support and the love of Christ, I went from homelessness to having a stable home and meaningful work."</p>
+                                <div class="testimony-author">
+                                    <img src="img/Avatar.jpg" alt="Michael" class="rounded-circle me-3" style="width: 60px; height: 60px; object-fit: cover;">
+                                    <div>
+                                        <h5 class="mb-0">Michael Davis</h5>
+                                        <small class="text-muted">Member since 2018 • Outreach Ministry</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="testimony-card modern-card">
+                            <div class="testimony-content">
+                                <div class="testimony-quote mb-3">
+                                    <i class="fas fa-quote-left text-success fs-1 opacity-25"></i>
+                                </div>
+                                <p class="testimony-text">"The youth ministry here saved my life. I found friends who truly care, learned about God's love, and discovered my calling to serve others. This church became my family."</p>
+                                <div class="testimony-author">
+                                    <img src="img/Avatar3.png" alt="Sarah" class="rounded-circle me-3" style="width: 60px; height: 60px; object-fit: cover;">
+                                    <div>
+                                        <h5 class="mb-0">Sarah Johnson</h5>
+                                        <small class="text-muted">Youth Leader • Member since 2016</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="testimony-card modern-card">
+                            <div class="testimony-content">
+                                <div class="testimony-quote mb-3">
+                                    <i class="fas fa-quote-left text-warning fs-1 opacity-25"></i>
+                                </div>
+                                <p class="testimony-text">"After losing my spouse, I felt completely alone. This church community wrapped me in love, provided emotional support, and helped me find healing through faith."</p>
+                                <div class="testimony-author">
+                                    <img src="img/Avatar2.jpg" alt="Grace" class="rounded-circle me-3" style="width: 60px; height: 60px; object-fit: cover;">
+                                    <div>
+                                        <h5 class="mb-0">Grace Wilson</h5>
+                                        <small class="text-muted">Widow's Ministry • Member since 2020</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="testimony-card modern-card">
+                            <div class="testimony-content">
+                                <div class="testimony-quote mb-3">
+                                    <i class="fas fa-quote-left text-info fs-1 opacity-25"></i>
+                                </div>
+                                <p class="testimony-text">"The worship ministry here opened my eyes to the beauty of praising God. I found my voice in worship and discovered a passion for leading others in song."</p>
+                                <div class="testimony-author">
+                                    <img src="img/Avatar.jpg" alt="David" class="rounded-circle me-3" style="width: 60px; height: 60px; object-fit: cover;">
+                                    <div>
+                                        <h5 class="mb-0">David Brown</h5>
+                                        <small class="text-muted">Worship Team • Member since 2019</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visit Us -->
+        <section class="visit-section">
+            <div class="container">
+                <div class="section-intro text-center mb-5">
+                    <h2 class="display-5 fw-bold text-primary mb-3">Visit Us</h2>
+                    <p class="lead text-muted">We'd love to welcome you to our church family</p>
+                </div>
+
+                <div class="row g-5">
+                    <div class="col-lg-8">
+                        <div class="visit-info">
+                            <div class="visit-detail">
+                                <div class="icon bg-primary text-white">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h6>Location</h6>
+                                    <p class="mb-0">St Johns Chapel Mengo<br>Kampala, Uganda</p>
+                                </div>
+                            </div>
+
+                            <div class="visit-detail">
+                                <div class="icon bg-success text-white">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h6>Service Times</h6>
+                                    <p class="mb-1"><strong>Sunday Service:</strong> 10:00 AM</p>
+                                    <p class="mb-1"><strong>Wednesday Prayer:</strong> 7:00 PM</p>
+                                    <p class="mb-0"><strong>Bible Study:</strong> Friday 6:00 PM</p>
+                                </div>
+                            </div>
+
+                            <div class="visit-detail">
+                                <div class="icon bg-warning text-white">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h6>Contact</h6>
+                                    <p class="mb-1"><strong>Phone:</strong> +256 750 691 819</p>
+                                    <p class="mb-1"><strong>Email:</strong> info@stjohnschapelmengo.org</p>
+                                    <p class="mb-0"><strong>WhatsApp:</strong> +256 750 691 819</p>
+                                </div>
+                            </div>
+
+                            <div class="visit-detail">
+                                <div class="icon bg-info text-white">
+                                    <i class="fas fa-share-alt"></i>
+                                </div>
+                                <div>
+                                    <h6>Follow Us</h6>
+                                    <div class="social-links mt-2">
+                                        <a href="https://www.facebook.com/stjohnschapelmengo" target="_blank" class="text-primary me-3">
+                                            <i class="fab fa-facebook-f fs-4"></i>
+                                        </a>
+                                        <a href="https://www.instagram.com/stjohnschapelmengo" target="_blank" class="text-danger me-3">
+                                            <i class="fab fa-instagram fs-4"></i>
+                                        </a>
+                                        <a href="https://wa.me/256750691819" target="_blank" class="text-success me-3">
+                                            <i class="fab fa-whatsapp fs-4"></i>
+                                        </a>
+                                        <a href="https://www.youtube.com/stjohnschapelmengo" target="_blank" class="text-danger">
+                                            <i class="fab fa-youtube fs-4"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="visit-map mb-4">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.757!2d32.5825!3d0.3476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbb8b1e9c0b8b%3A0x4b6c8f0b0b0b0b0b!2sKampala%2C%20Uganda!5e0!3m2!1sen!2s!4v1634567890123!5m2!1sen!2s" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                        <div class="church-photo">
+                            <img src="img/gallery-1.jpg" alt="St Johns Chapel Mengo" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Join Our Family -->
+        <section class="join-family-cta">
+            <div class="container text-center">
+                <div class="section-icon mb-4">
+                    <i class="fas fa-heart text-white fs-1"></i>
+                </div>
+                <h2 class="display-5 fw-bold mb-4">Join Our Family</h2>
+                <p class="lead mb-5 max-width-600 mx-auto">We invite you to become part of our Christ-centered community where faith comes alive and relationships thrive.</p>
+                <div class="join-action">
+                    <a href="contact.html" class="btn btn-light btn-lg me-3 join-btn">
+                        <i class="fas fa-calendar-check me-2"></i>Plan a Visit
+                    </a>
+                    <a href="ministries.html" class="btn btn-outline-light btn-lg me-3 join-btn">
+                        <i class="fas fa-users me-2"></i>Join a Ministry
+                    </a>
+                    <a href="#contact-form" class="btn btn-outline-light btn-lg join-btn">
+                        <i class="fas fa-user-plus me-2"></i>Become a Member
+                    </a>
+                </div>
+                <p class="text-white-50 mt-3 mb-0">Give / Support Our Mission</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="img/logo.jpg" alt="St Johns Chapel Mengo Logo" class="footer-logo mb-3" style="height: 50px;">
+                    <h5>St Johns Chapel Mengo</h5>
+                    <p>A welcoming Christian community in Kampala, dedicated to worship, fellowship, and service to our neighbors.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/stjohnschapelmengo" target="_blank" class="text-light me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/stjohnschapelmengo" target="_blank" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/256750691819" target="_blank" class="text-light me-3" title="Chat with us on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.youtube.com/stjohnschapelmengo" target="_blank" class="text-light me-3" title="Watch our sermons on YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="ministries.html" class="text-light">Our Ministries</a></li>
+                        <li><a href="programs.html" class="text-light">Programs & Services</a></li>
+                        <li><a href="events.html" class="text-light">Events</a></li>
+                        <li><a href="sermons.html" class="text-light">Sermons</a></li>
+                        <li><a href="contact.html" class="text-light">Contact Us</a></li>
                     </ul>
                 </div>
-                <div class="story-gallery">
-                    <div class="gallery-placeholder">⛪</div>
-                    <div class="gallery-placeholder">🤝</div>
+                <div class="col-md-4">
+                    <h5>Service Times</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-clock me-2"></i>Sunday Service: 10:00 AM</li>
+                        <li><i class="fas fa-clock me-2"></i>Wednesday Prayer: 7:00 PM</li>
+                        <li><i class="fas fa-clock me-2"></i>Bible Study: Friday 6:00 PM</li>
+                    </ul>
+                    <p><i class="fas fa-phone me-2"></i>+256 750 691 819</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@stjohnschapelmengo.org</p>
                 </div>
             </div>
-
-            <h3>Our Mission</h3>
-            <p>To reach and disciple young people in Mengo, fostering a community where faith grows, relationships deepen, and lives are transformed through Jesus Christ. We believe that when young people encounter God's love, they become unstoppable forces for good in their communities and beyond.</p>
-
-            <h3>Our Vision</h3>
-            <p>A generation of young leaders who are deeply rooted in faith, fully equipped for service, and passionately committed to sharing God's love with the world. We envision a church that doesn't just attend services, but actively transforms lives and communities.</p>
-
-            <div class="values-section">
-                <h3>Our Core Values</h3>
-                <div class="values-grid">
-                    <div class="value-card">
-                        <h4>🎵 Worship</h4>
-                        <p>Passionate, contemporary worship that connects hearts to heaven</p>
-                    </div>
-                    <div class="value-card">
-                        <h4>🤝 Fellowship</h4>
-                        <p>Authentic relationships built on love, trust, and mutual support</p>
-                    </div>
-                    <div class="value-card">
-                        <h4>📖 Discipleship</h4>
-                        <p>Growing deeper in faith through Bible study and spiritual mentorship</p>
-                    </div>
-                    <div class="value-card">
-                        <h4>🌍 Service</h4>
-                        <p>Active involvement in community outreach and social initiatives</p>
-                    </div>
-                    <div class="value-card">
-                        <h4>💪 Excellence</h4>
-                        <p>Striving for excellence in all we do, honoring God in our efforts</p>
-                    </div>
-                    <div class="value-card">
-                        <h4>❤️ Love</h4>
-                        <p>Unconditional love that reflects Christ's love for all people</p>
-                    </div>
-                </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2025 St Johns Chapel Mengo. All rights reserved.</p>
             </div>
-
-            <!-- Leadership Team Section -->
-            <section class="leadership-section">
-                <h2>Meet Our Leadership Team</h2>
-                <p class="section-intro">Our church is blessed to have visionary leaders who have dedicated their lives to nurturing young people in faith. Meet the incredible team that has made a profound impact on the lives of our community.</p>
-
-                <div class="staff-grid">
-                    <!-- Pastor -->
-                    <div class="staff-member featured">
-                        <div class="staff-photo">
-                            <div class="photo-placeholder">👨‍💼</div>
-                        </div>
-                        <div class="staff-info">
-                            <h3>Rev. Canon Lovincer Kiwanuka</h3>
-                            <p class="staff-title">Lead Pastor & Chaplain</p>
-                            <p class="staff-bio">Rev. Canon Lovincer Kiwanuka has been leading St. Johns Chapel Mengo since its founding, with a heart specifically for young adults. His passion for reaching and discipling young people has touched countless lives in the Mengo community and beyond. Known for his dynamic teaching style and authentic approach to mentorship, he has successfully built a thriving youth-centered church that continues to grow and impact lives.</p>
-                            <div class="staff-ministries">
-                                <h4>Ministry Focus:</h4>
-                                <ul>
-                                    <li>Youth Discipleship & Mentorship</li>
-                                    <li>Leadership Development</li>
-                                    <li>Biblical Teaching & Preaching</li>
-                                    <li>Community Outreach Programs</li>
-                                </ul>
-                            </div>
-                            <div class="staff-quote">
-                                <p>"Our mission is to see every young person discover their purpose in God's Kingdom and become the leader He created them to be."</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Church Administrator -->
-                    <div class="staff-member">
-                        <div class="staff-photo">
-                            <div class="photo-placeholder">👨‍💼</div>
-                        </div>
-                        <div class="staff-info">
-                            <h3>Oscar Orikiriza</h3>
-                            <p class="staff-title">Church Administrator</p>
-                            <p class="staff-bio">Oscar Orikiriza serves as our dedicated Church Administrator, ensuring the smooth operation of all church activities and ministries. With a passion for organization and a heart for service, he handles administrative duties, coordinates events, and supports the church's mission to reach and serve the community effectively.</p>
-                            <div class="staff-ministries">
-                                <h4>Ministry Focus:</h4>
-                                <ul>
-                                    <li>Church Administration & Operations</li>
-                                    <li>Event Planning & Coordination</li>
-                                    <li>Member Services & Support</li>
-                                    <li>Communication & Outreach</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="staff-impact">
-                    <h2>Making a Difference in Young Lives</h2>
-                    <p class="section-intro">Our staff team has been instrumental in transforming the lives of young people in our community. Here are some of the ways they've made an impact:</p>
-
-                    <div class="impact-stats">
-                        <div class="stat">
-                            <h3>200+</h3>
-                            <p>Young People Discipled</p>
-                        </div>
-                        <div class="stat">
-                            <h3>50+</h3>
-                            <p>Life Transformations</p>
-                        </div>
-                        <div class="stat">
-                            <h3>15+</h3>
-                            <p>Community Projects Led</p>
-                        </div>
-                        <div class="stat">
-                            <h3>5+</h3>
-                            <p>Years of Combined Service</p>
-                        </div>
-                    </div>
-
-                    <div class="impact-testimonials">
-                        <h3>Stories of Impact</h3>
-                        <div class="testimonial-grid">
-                            <div class="impact-testimonial">
-                                <p>"Rev. Canon Lovincer Kiwanuka completely changed my perspective on my future. Through his mentorship, I discovered my calling and now serve as a youth leader in my community."</p>
-                                <cite>- Sarah, 19</cite>
-                            </div>
-                            <div class="impact-testimonial">
-                                <p>"The youth ministry team helped me through the most difficult time in my life. They showed me that God has a plan for my life and gave me hope when I had none."</p>
-                                <cite>- Michael, 22</cite>
-                            </div>
-                            <div class="impact-testimonial">
-                                <p>"Thanks to the counseling and support I received, I was able to overcome personal challenges and graduate with honors. I wouldn't be where I am today without this church family."</p>
-                                <cite>- Grace, 20</cite>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="staff-cta">
-                    <h3>Want to Connect with Our Leadership?</h3>
-                    <p>Our staff team is here to support you, mentor you, and walk alongside you in your faith journey. Whether you need guidance, counseling, or just someone to talk to, we're here for you.</p>
-                    <a href="contact.html" class="btn">Get In Touch</a>
-                </div>
-            </section>
-
-            <div class="gallery">
-                <!-- Placeholder for photos from social media -->
-                <div class="gallery-item">⛪</div>
-                <div class="gallery-item">👥</div>
-                <div class="gallery-item">🎵</div>
-                <div class="gallery-item">🌍</div>
-            </div>
-
-            <div class="youtube-integration">
-                <h3>📺 Watch Us Live</h3>
-                <p>Can't make it to church in person? Join our services live on YouTube! Experience the same powerful worship, inspiring messages, and community connection from wherever you are.</p>
-                <div class="live-info">
-                    <div class="live-card">
-                        <h4>🔴 Live Service</h4>
-                        <p>Every Sunday at 9:00 AM (Mengo Time)</p>
-                        <a href="https://www.youtube.com/@st.johnschapelmengo" target="_blank" class="btn">Watch Live Now</a>
-                    </div>
-                    <div class="live-card">
-                        <h4>📱 Subscribe for Updates</h4>
-                        <p>Get notified when we go live and for new content</p>
-                        <a href="https://www.youtube.com/@st.johnschapelmengo?sub_confirmation=1" target="_blank" class="btn">Subscribe</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="footer-content">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>Contact Us</h4>
-                <p>Phone: +256 788 806 009</p>
-                <p>Email: <a href="mailto:stjohnschapelmengo@gmail.com">stjohnschapelmengo@gmail.com</a></p>
-                <p>Location: Mengo, Uganda</p>
-            </div>
-            <div class="footer-section">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="prayer.html">Prayer</a></li>
-                    <li><a href="giving.html">Give Online</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-            </div>
-            <div class="footer-section">
-                <h4>Service Times</h4>
-                <p>Sunday Worship: 9:00 AM</p>
-                <p>Tuesday Bible Study: 4:30-6pm</p>
-                <p>Worship Evening: Last Friday of month</p>
-            </div>
-            <div class="footer-section">
-                <h4>Follow Us</h4>
-                <a href="https://www.instagram.com/stjohnschapel_mengo?igsh=bXRwZGNxbzIzdGk1" target="_blank">Instagram</a><br>
-                <a href="https://www.tiktok.com/@st..johns.chapel?_r=1&_t=ZM-91I4IBGMUga" target="_blank">TikTok</a><br>
-                <a href="https://www.youtube.com/@st.johnschapelmengo" target="_blank">YouTube</a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2023 St. Johns Chapel Mengo. All rights reserved. | <a href="https://www.youtube.com/@st.johnschapelmengo" target="_blank" style="color: #60a5fa;">Watch Live on YouTube</a></p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- WhatsApp Widget -->
+    <div id="whatsapp-widget" class="whatsapp-widget">
+        <a href="https://wa.me/256750691819" target="_blank" class="whatsapp-link" title="Chat with us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+
+    <!-- About Page Enhancements -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Intersection Observer for scroll animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('loading');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all elements that should animate on scroll
+            document.querySelectorAll('.modern-card, .impact-item, .culture-card, .leader-card, .testimony-card, .timeline-item').forEach(el => {
+                observer.observe(el);
+            });
+
+            // Enhanced hero button interactions
+            const heroBtns = document.querySelectorAll('.hero-btn');
+            heroBtns.forEach(btn => {
+                btn.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px) scale(1.05)';
+                });
+
+                btn.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+
+            // Timeline animation on scroll
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            const timelineObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                        setTimeout(() => {
+                            entry.target.style.opacity = '1';
+                            entry.target.style.transform = 'translateX(0)';
+                        }, index * 200);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            timelineItems.forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateX(-50px)';
+                item.style.transition = 'all 0.8s ease-out';
+                timelineObserver.observe(item);
+            });
+
+            // Counter animation for impact numbers
+            function animateCounter(element, target) {
+                let current = 0;
+                const increment = target / 100;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        element.textContent = target + '+';
+                        clearInterval(timer);
+                    } else {
+                        element.textContent = Math.floor(current) + '+';
+                    }
+                }, 20);
+            }
+
+            // Trigger counter animations when impact section is visible
+            const impactObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const numbers = entry.target.querySelectorAll('.impact-number');
+                        numbers.forEach(number => {
+                            const target = parseInt(number.textContent.replace('+', ''));
+                            animateCounter(number, target);
+                        });
+                        impactObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            const impactSection = document.querySelector('.impact-showcase');
+            if (impactSection) {
+                impactObserver.observe(impactSection);
+            }
+
+            // Enhanced card hover effects
+            document.querySelectorAll('.modern-card').forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px) rotateX(5deg)';
+                    this.style.boxShadow = '0 20px 40px rgba(0,0,0,0.2)';
+                });
+
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) rotateX(0)';
+                    this.style.boxShadow = '';
+                });
+            });
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Parallax effect for hero section
+            window.addEventListener('scroll', function() {
+                const scrolled = window.pageYOffset;
+                const heroImage = document.querySelector('.hero-image');
+                if (heroImage) {
+                    heroImage.style.transform = `translateY(${scrolled * 0.5}px)`;
+                }
+            });
+
+            // Page loads normally without fade animation
+
+            // Testimonial carousel effect
+            let testimonialIndex = 0;
+            const testimonials = document.querySelectorAll('.testimony-card');
+
+            function showNextTestimonial() {
+                testimonials.forEach((testimonial, index) => {
+                    testimonial.style.opacity = index === testimonialIndex ? '1' : '0.3';
+                    testimonial.style.transform = index === testimonialIndex ? 'scale(1)' : 'scale(0.95)';
+                });
+                testimonialIndex = (testimonialIndex + 1) % testimonials.length;
+            }
+
+            if (testimonials.length > 0) {
+                setInterval(showNextTestimonial, 5000);
+            }
+
+            // Interactive Story Cards Functionality
+            const storyCards = document.querySelectorAll('.story-card');
+            const indicators = document.querySelectorAll('.indicator');
+            const prevBtn = document.getElementById('prevChapter');
+            const nextBtn = document.getElementById('nextChapter');
+            let currentChapter = 1;
+            let autoFlipInterval;
+
+            // Initialize story cards
+            function initializeStoryCards() {
+                storyCards.forEach((card, index) => {
+                    const chapter = index + 1;
+                    card.setAttribute('data-chapter', chapter);
+
+                    // Add click event for manual flipping
+                    card.addEventListener('click', function() {
+                        if (!this.classList.contains('flipping')) {
+                            this.classList.add('flipping');
+                            setTimeout(() => {
+                                this.classList.remove('flipping');
+                            }, 800);
+                        }
+                    });
+
+                    // Add hover effects
+                    card.addEventListener('mouseenter', function() {
+                        clearInterval(autoFlipInterval);
+                    });
+
+                    card.addEventListener('mouseleave', function() {
+                        startAutoFlip();
+                    });
+                });
+            }
+
+            // Update indicators
+            function updateIndicators(activeChapter) {
+                indicators.forEach((indicator, index) => {
+                    const chapter = index + 1;
+                    if (chapter === activeChapter) {
+                        indicator.classList.add('active');
+                    } else {
+                        indicator.classList.remove('active');
+                    }
+                });
+            }
+
+            // Navigate to specific chapter
+            function goToChapter(chapter) {
+                currentChapter = chapter;
+                updateIndicators(chapter);
+
+                // Highlight the current chapter card
+                storyCards.forEach((card, index) => {
+                    if (index + 1 === chapter) {
+                        card.style.transform = 'scale(1.05)';
+                        card.style.zIndex = '10';
+                        setTimeout(() => {
+                            card.style.transform = 'scale(1)';
+                            card.style.zIndex = '1';
+                        }, 300);
+                    }
+                });
+            }
+
+            // Navigation button handlers
+            if (prevBtn && nextBtn) {
+                prevBtn.addEventListener('click', function() {
+                    currentChapter = currentChapter > 1 ? currentChapter - 1 : storyCards.length;
+                    goToChapter(currentChapter);
+                });
+
+                nextBtn.addEventListener('click', function() {
+                    currentChapter = currentChapter < storyCards.length ? currentChapter + 1 : 1;
+                    goToChapter(currentChapter);
+                });
+            }
+
+            // Indicator click handlers
+            indicators.forEach((indicator, index) => {
+                indicator.addEventListener('click', function() {
+                    const chapter = parseInt(this.getAttribute('data-chapter'));
+                    goToChapter(chapter);
+                });
+            });
+
+            // Auto-flip functionality
+            function startAutoFlip() {
+                autoFlipInterval = setInterval(() => {
+                    const randomCard = storyCards[Math.floor(Math.random() * storyCards.length)];
+                    if (!randomCard.classList.contains('flipping')) {
+                        randomCard.classList.add('flipping');
+                        setTimeout(() => {
+                            randomCard.classList.remove('flipping');
+                        }, 800);
+                    }
+                }, 4000);
+            }
+
+            // Keyboard navigation
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'ArrowLeft' && prevBtn) {
+                    prevBtn.click();
+                } else if (e.key === 'ArrowRight' && nextBtn) {
+                    nextBtn.click();
+                } else if (e.key >= '1' && e.key <= '5') {
+                    const chapter = parseInt(e.key);
+                    if (chapter <= storyCards.length) {
+                        goToChapter(chapter);
+                    }
+                }
+            });
+
+            // Initialize everything
+            if (storyCards.length > 0) {
+                initializeStoryCards();
+                updateIndicators(currentChapter);
+                startAutoFlip();
+            }
+
+            // Story card scroll animations
+            const storyObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                        setTimeout(() => {
+                            entry.target.style.opacity = '1';
+                            entry.target.style.transform = 'translateY(0) rotateY(0deg)';
+                        }, index * 150);
+                    }
+                });
+            }, { threshold: 0.2 });
+
+            storyCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(50px) rotateY(-15deg)';
+                card.style.transition = 'all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+                storyObserver.observe(card);
+            });
+        });
+    </script>
 </body>
 </html>
